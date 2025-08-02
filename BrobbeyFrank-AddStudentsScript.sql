@@ -1,0 +1,21 @@
+INSERT INTO Students (StudentID, SIN, FirstName, LastName, Email, Phone, StartDate, ProgramID)
+VALUES
+    (9409650, '715-423-847', 'Meera', 'Iyer', 'meera.iyer650@conestogac.on.ca', '437-356-3672', '2023-09-01', 15),
+    (2208720, '193-482-729', 'Meera', 'Chopra', 'meera.chopra720@conestogac.on.ca', '437-384-9716', '2023-09-01', 8), 
+    (2000353, '159-166-951', 'Kiara', 'Mehta', 'kiara.mehta353@conestogac.on.ca', '437-632-6487', '2023-09-01', 6), 
+    (8183707, '485-643-805', 'Vihaan', 'Reddy', 'vihaan.reddy707@conestogac.on.ca', '437-122-8172', '2023-09-01', 12), 
+    (6175263, '614-202-877', 'Arjun', 'Verma', 'arjun.verma263@conestogac.on.ca', '437-371-6467', '2023-09-01', 10),
+    (2514562, '265-332-340', 'Vihaan', 'Patel', 'vihaan.patel562@conestogac.on.ca', '437-976-3646', '2023-09-01', 11),
+    (2155254, '297-111-191', 'Ishita', 'Sharma', 'ishita.sharma254@conestogac.on.ca', '437-898-8213', '2023-09-01', 14),
+    (3696755, '274-556-950', 'Jiya', 'Verma', 'jiya.verma755@conestogac.on.ca', '437-349-2920', '2023-09-01', 14),
+    (6007187, '587-683-847', 'Kiara', 'Bose', 'kiara.bose187@conestogac.on.ca', '437-916-3078', '2023-09-01', 15),
+    (8005788, '234-850-196', 'Kiara', 'Reddy', 'kiara.reddy788@conestogac.on.ca', '437-914-8077', '2023-09-01', 12),
+    (8700811, '111-293-898', 'Jiya', 'Patel', 'jiya.patel811@conestogac.on.ca', '437-560-3378', '2023-09-01', 13),
+    (6489035, '164-392-128', 'Zayn', 'Reddy', 'zayn.reddy35@conestogac.on.ca', '437-497-4015', '2023-09-01', 9),
+    (3775732, '598-609-786', 'Rohan', 'Bose', 'rohan.bose732@conestogac.on.ca', '437-780-6114', '2023-09-01', 8),
+    (4107676, '367-192-163', 'Arjun', 'Patel', 'arjun.patel676@conestogac.on.ca', '437-916-8980', '2023-09-01', 11),
+    (2225217, '187-179-629', 'Vihaan', 'Kapoor', 'vihaan.kapoor217@conestogac.on.ca', '437-737-5632', '2023-09-01', 6),
+    (8617989, '869-105-526', 'Ishita', 'Iyer', 'ishita.iyer989@conestogac.on.ca', '437-442-8922', '2023-09-01', 6),
+    (3991137, '543-199-247', 'Vihaan', 'Mehta', 'vihaan.mehta137@conestogac.on.ca', '437-270-5467', '2023-09-01', 8),
+    (3066700, '221-313-399', 'Vihaan', 'Mehta', 'vihaan.mehta700@conestogac.on.ca', '437-696-2614', '2023-09-01', 6),
+    (1252554, '723-609-428', 'Zayn', 'Kapoor', 'zayn.kapoor554@conestogac.on.ca', '437-498-8700', '2023-09-01', 13);
